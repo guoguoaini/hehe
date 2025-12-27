@@ -1,0 +1,322 @@
+{
+  "name": "DEMO",
+  "type": "ARM",
+  "dependenceList": [],
+  "srcDirs": [
+    ".eide/deps"
+  ],
+  "virtualFolder": {
+    "name": "<virtual_root>",
+    "files": [],
+    "folders": [
+      {
+        "name": "USER",
+        "files": [
+          {
+            "path": "main.c"
+          },
+          {
+            "path": "stm32f4xx_it.c"
+          },
+          {
+            "path": "system_stm32f4xx.c"
+          },
+          {
+            "path": "utlis.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "HARDWARE",
+        "files": [
+          {
+            "path": "../HARDWARE/LED/led.c"
+          },
+          {
+            "path": "../HARDWARE/BEEP/beep.c"
+          },
+          {
+            "path": "../HARDWARE/KEY/key.c"
+          },
+          {
+            "path": "../HARDWARE/TIMER/timer.c"
+          },
+          {
+            "path": "../HARDWARE/CONTROL/control.c"
+          },
+          {
+            "path": "../HARDWARE/LORA/lora.c"
+          },
+          {
+            "path": "../HARDWARE/FOLLOWFOCUS/followfocus.c"
+          },
+          {
+            "path": "../HARDWARE/FOLLOWFOCUS/followfocus.h"
+          },
+          {
+            "path": "../HARDWARE/DJI/custom_crc16.c"
+          },
+          {
+            "path": "../HARDWARE/DJI/custom_crc32.c"
+          },
+          {
+            "path": "../HARDWARE/DJI/dji_sdk.c"
+          },
+          {
+            "path": "../HARDWARE/addr_entry_device.c"
+          },
+          {
+            "path": "../HARDWARE/hx_rs485_interface.c"
+          },
+          {
+            "path": "../HARDWARE/hx_rs485_interface.h"
+          },
+          {
+            "path": "../HARDWARE/preset_point_macro.c"
+          },
+          {
+            "path": "../HARDWARE/preset_point_macro.h"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "SYSTEM",
+        "files": [
+          {
+            "path": "../SYSTEM/delay/delay.c"
+          },
+          {
+            "path": "../SYSTEM/sys/sys.c"
+          },
+          {
+            "path": "../SYSTEM/usart/usart.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "CORE",
+        "files": [
+          {
+            "path": "../CORE/startup_stm32f40_41xxx.s"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "FWLIB",
+        "files": [
+          {
+            "path": "../FWLIB/src/misc.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_gpio.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_rcc.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_syscfg.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_usart.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_dma.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_dma2d.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_tim.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_iwdg.c"
+          },
+          {
+            "path": "../FWLIB/src/stm32f4xx_can.c"
+          }
+        ],
+        "folders": []
+      },
+      {
+        "name": "README",
+        "files": [],
+        "folders": []
+      }
+    ]
+  },
+  "outDir": "build",
+  "deviceName": null,
+  "packDir": null,
+  "miscInfo": {
+    "uid": "204e94357bde15cc34a3ddc7b459b50d"
+  },
+  "targets": {
+    "USART": {
+      "excludeList": [],
+      "toolchain": "AC5",
+      "compileConfig": {
+        "cpuType": "Cortex-M4",
+        "floatingPointHardware": "single",
+        "scatterFilePath": "<YOUR_LINKER_SCRIPT>.lds",
+        "useCustomScatterFile": false,
+        "storageLayout": {
+          "RAM": [
+            {
+              "tag": "RAM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "RAM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "RAM",
+              "id": 3,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "noInit": false
+            },
+            {
+              "tag": "IRAM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x20000000",
+                "size": "0x20000"
+              },
+              "isChecked": true,
+              "noInit": false
+            },
+            {
+              "tag": "IRAM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x10000000",
+                "size": "0x10000"
+              },
+              "isChecked": false,
+              "noInit": false
+            }
+          ],
+          "ROM": [
+            {
+              "tag": "ROM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "ROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "ROM",
+              "id": 3,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            },
+            {
+              "tag": "IROM",
+              "id": 1,
+              "mem": {
+                "startAddr": "0x8000000",
+                "size": "0x40000"
+              },
+              "isChecked": true,
+              "isStartup": true
+            },
+            {
+              "tag": "IROM",
+              "id": 2,
+              "mem": {
+                "startAddr": "0x0",
+                "size": "0x0"
+              },
+              "isChecked": false,
+              "isStartup": false
+            }
+          ]
+        },
+        "options": "null"
+      },
+      "uploader": "JLink",
+      "uploadConfig": {
+        "bin": "",
+        "baseAddr": "",
+        "cpuInfo": {
+          "vendor": "null",
+          "cpuName": "null"
+        },
+        "proType": 1,
+        "speed": 8000,
+        "otherCmds": ""
+      },
+      "uploadConfigMap": {},
+      "custom_dep": {
+        "name": "default",
+        "incList": [
+          "../CORE",
+          "../SYSTEM/delay",
+          "../SYSTEM/sys",
+          "../SYSTEM/usart",
+          "../FWLIB/STM32F4xx_StdPeriph_Driver/inc",
+          "../FWLIB/inc",
+          ".",
+          "../HARDWARE/BEEP",
+          "../HARDWARE/KEY",
+          "../HARDWARE/LED",
+          "../HARDWARE/TIMER",
+          "../HARDWARE/CONTROL",
+          "../HARDWARE/LORA",
+          "../HARDWARE/FOLLOWFOCUS",
+          "../HARDWARE/DJI",
+          "../HARDWARE",
+          ".cmsis/dsp_lib",
+          ".cmsis/include",
+          "RTE/_USART",
+          ".eide/deps"
+        ],
+        "libList": [],
+        "sourceDirList": [],
+        "defineList": [
+          "STM32F40_41xxx",
+          "USE_STDPERIPH_DRIVER",
+          "STARTGTIME_0621"
+        ]
+      }
+    }
+  },
+  "version": "3.3"
+}

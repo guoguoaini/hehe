@@ -1,0 +1,38 @@
+---- dolly.Run_I_C Matches (34 in 2 files) ----
+Go_Point in control.c (HARDWARE\CONTROL) : 		if ((dolly.lead && (dolly.Run_I_C == 0 || dolly.Run_I_C == 1)) || (pan.lead && (pan.Run_I_C == 0 || pan.Run_I_C == 1)) || (titl.lead && (titl.Run_I_C == 0 || titl.Run_I_C == 1)))
+Go_Point in control.c (HARDWARE\CONTROL) : 				dolly.S_MAX_I_C = Check_J_MAX(dolly.S, dolly.Run_I_C); //路程对应的最大速度（加速的最高次数）
+Go_Point in control.c (HARDWARE\CONTROL) : 				dolly.Run_I_C = 0; //从零开始加速
+Go_Point_No_Stop in control.c (HARDWARE\CONTROL) : 					dolly.S_MAX_I_C = Check_J_MAX(dolly.S, dolly.Run_I_C); //路程对应的最大速度（加速的最高次数）
+Go_Point_No_Stop in control.c (HARDWARE\CONTROL) : 				dolly.Run_I_C = 0; //从零开始加速
+JT_dolly_control in control.c (HARDWARE\CONTROL) : 			dolly.Run_I_C = 0; //从零开始加速
+JT_dolly_control in control.c (HARDWARE\CONTROL) : 				if (dolly.I_C > dolly.Run_I_C) //比较当前速度，从当前速度加速
+JT_dolly_control in control.c (HARDWARE\CONTROL) : 				else if (dolly.I_C < dolly.Run_I_C) //比较当前速度，从当前速度减速
+JT_dolly_control in control.c (HARDWARE\CONTROL) : 				if (dolly.I_C > dolly.Run_I_C) //比较当前速度，从当前速度加速
+JT_dolly_control in control.c (HARDWARE\CONTROL) : 				else if (dolly.I_C < dolly.Run_I_C) //比较当前速度，从当前速度减速
+virtual_boundary_stop in control.c (HARDWARE\CONTROL) : 			dolly.S_MAX_I_C = Check_J_MAX(dolly.Limit_S, dolly.Run_I_C); //路程对应的最大速度（加速的最高次数）
+YG_dolly_control in control.c (HARDWARE\CONTROL) : 				dolly.Run_I_C = 0; //从零开始加速
+YG_dolly_control in control.c (HARDWARE\CONTROL) : 					if (dolly.I_C > dolly.Run_I_C) //比较当前速度，从当前速度加速
+YG_dolly_control in control.c (HARDWARE\CONTROL) : 					else if (dolly.I_C < dolly.Run_I_C) //比较当前速度，从当前速度减速
+YG_dolly_control in control.c (HARDWARE\CONTROL) : 					if (dolly.I_C > dolly.Run_I_C) //比较当前速度，从当前速度加速
+YG_dolly_control in control.c (HARDWARE\CONTROL) : 					else if (dolly.I_C < dolly.Run_I_C) //比较当前速度，从当前速度减速
+limit_speed_distance_handle in control.c (HARDWARE\CONTROL) : 	dolly.S_MAX_I_C = Check_J_MAX(tmp, dolly.Run_I_C); //路程对应的最大速度（加速的最高次数）
+TIM8_BRK_TIM12_IRQHandler in timer.c (HARDWARE\TIMER) : 						if (dolly.Run_I_C == 0 || dolly.Run_I_C == 1)
+TIM8_BRK_TIM12_IRQHandler in timer.c (HARDWARE\TIMER) : 						dolly.Run_I_C = 0;
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 							if( dolly.Run_I_C >= dolly_limit_point.Limit_I_C ){
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 							if( dolly.Run_I_C >= dolly_limit_point.Limit_I_C ){
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 				dolly.Run_I_C++;	 //当前速度计数
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 				dolly.T_inter_T = 20 * dolly.Run_I_C / 100 + 1; //更新下次中断计数
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 				dolly.M_N_MAX = 4000000 / (20 * dolly.Run_I_C); //重装载值计算
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 				if (dolly.Run_I_C >= dolly.I_C) //运行到目标速度
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 				if ( dolly.Run_I_C >= dolly.I_C ) //未到指定速度
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 					if (dolly.Run_I_C != 0)
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 						dolly.Run_I_C--;
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 					if (dolly.Run_I_C > 0) //防止除以0;
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 						dolly.T_inter_T = 20 * dolly.Run_I_C / 100 + 1;	//更新下次中断计数
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 						dolly.M_N_MAX = 4000000 / (20 * dolly.Run_I_C);	//重装载值计算
+TIM1_UP_TIM10_IRQHandler in timer.c (HARDWARE\TIMER) : 					if (dolly.Run_I_C == dolly.I_C) //减速到目标速度
+---- dolly.Run_I_C Matches (0 in 0 files) ----
+---- v_dolly_h Matches (2 in 2 files) ----
+MAX_V_calculation in control.c (HARDWARE\CONTROL) : 	dolly.RX_V = (lora_data_rx.ad_val.v_dolly_h << 8) | lora_data_rx.ad_val.v_dolly_L;
+lora::{anonad_val} in lora.h (HARDWARE\LORA) : 		unsigned char v_dolly_h;
+---- PB8 Matches (0 in 0 files) ----
